@@ -1,0 +1,13 @@
+{
+  "name": "city-rat",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --format=iife --minify --outfile=build/main.js --log-level=warning && python3 pack.py build/main.js ../index.html shell.html"
+  },
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "meshoptimizer": "^0.22.0",
+    "three": "^0.170.0"
+  }
+}

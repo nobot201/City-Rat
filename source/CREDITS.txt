@@ -1,0 +1,17 @@
+Building parts and textures added by src/parts.js
+All from Poly Haven (https://polyhaven.com), licence CC0 1.0 (public domain, https://creativecommons.org/publicdomain/zero/1.0/).
+
+Models (cut into single parts, simplified with meshoptimizer, recompressed; asset id -> name in geo.json)
+  modular_urban_apartments_facade  -> awH awP awS awL awD (sash windows), adoor (front door)
+  modular_factory_facade           -> fwS fwM fwT (steel sash windows)
+  rollershutter_window_02          -> rsh2 rsh2g
+  rollershutter_window_03          -> rsh3
+  modular_metal_gutter             -> gutF gutS gutB gutH
+  industrial_caged_sconce          -> sconA
+  planter_box_01                   -> plbx
+Already in the game and used in new places
+  modular_airduct_rectangular_01 (duct2 ductb), rollershutter_window_01 (shutg), exterior_aircon_unit (acu),
+  power_box_01 (pbox), utility_box_01 (ubox), security_camera_01 (cctv), shrub_03 (plant2)
+
+Textures
+  brick_wall_006                   -> s_brk6
